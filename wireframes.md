@@ -10,4 +10,34 @@
 ![ticket details wireframe](https://github.com/Ryagg/scifi_zone/blob/main/wireframes/ticket_detail.jpg)
 
 ## Autograph / photoshoot ticket details
-https://github.com/Ryagg/scifi_zone/blob/main/wireframes/ticket_detail_autograph_photo.jpg
+![autograph and photoshoot ticket details wireframe](https://github.com/Ryagg/scifi_zone/blob/main/wireframes/ticket_detail_autograph_photo.jpg)
+
+## Packages
+![packages wireframe](https://github.com/Ryagg/scifi_zone/blob/main/wireframes/packages.jpg)
+
+## Package details
+![Package details wireframe](https://github.com/Ryagg/scifi_zone/blob/main/wireframes/package_detail.jpg)
+
+## Actor (guest) details
+![Actor details wireframe](https://github.com/Ryagg/scifi_zone/blob/main/wireframes/actor_detail.jpg)
+
+## Shopping bag
+![shopping bag wireframe](https://github.com/Ryagg/scifi_zone/blob/main/wireframes/bag.jpg)
+
+## Checkout
+![checkout wireframe](https://github.com/Ryagg/scifi_zone/blob/main/wireframes/checkout.jpg)
+
+## Profile
+![profile wireframe](https://github.com/Ryagg/scifi_zone/blob/main/wireframes/profile.jpg)
+
+## Add ticket
+![add ticket wireframe](https://github.com/Ryagg/scifi_zone/blob/main/wireframes/add_ticket.jpg)
+
+## Edit ticket
+![edit ticket wireframe](https://github.com/Ryagg/scifi_zone/blob/main/wireframes/edit_ticket.jpg)
+
+## Add package
+![add package wireframe](https://github.com/Ryagg/scifi_zone/blob/main/wireframes/add_package.jpg)
+
+## Edit package
+![edit package wireframe](https://github.com/Ryagg/scifi_zone/blob/main/wireframes/edit_package.jpg)
