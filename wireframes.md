@@ -20,6 +20,9 @@ Wireframes containing only the wireframe for mobile devices don't differ signifi
 ## Package details
 ![Package details wireframe](https://github.com/Ryagg/scifi_zone/blob/main/wireframes/package_detail.jpg)
 
+## Actors
+![actors wireframe](https://github.com/Ryagg/scifi_zone/blob/main/wireframes/actors.jpg)
+
 ## Actor (guest) details
 ![Actor details wireframe](https://github.com/Ryagg/scifi_zone/blob/main/wireframes/actor_detail.jpg)
 
@@ -32,6 +35,12 @@ Wireframes containing only the wireframe for mobile devices don't differ signifi
 ## Profile
 ![profile wireframe](https://github.com/Ryagg/scifi_zone/blob/main/wireframes/profile.jpg)
 
+## Timetable
+![timetable wireframe](https://github.com/Ryagg/scifi_zone/blob/main/wireframes/timetable.jpg)
+
+## Panel details
+![panel details wireframe](https://github.com/Ryagg/scifi_zone/blob/main/wireframes/panel_details.jpg)
+
 ## Add ticket
 ![add ticket wireframe](https://github.com/Ryagg/scifi_zone/blob/main/wireframes/add_ticket.jpg)
 
@@ -43,3 +52,6 @@ Wireframes containing only the wireframe for mobile devices don't differ signifi
 
 ## Edit package
 ![edit package wireframe](https://github.com/Ryagg/scifi_zone/blob/main/wireframes/edit_package.jpg)
+
+## Contact
+![contact wireframe](https://github.com/Ryagg/scifi_zone/blob/main/wireframes/contact.jpg)
