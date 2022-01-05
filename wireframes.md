@@ -1,4 +1,6 @@
 # Wireframes
+All wireframes except the landing page are shown without the contents from the base template.
+Wireframes containing only the wireframe for mobile devices don't differ significantly on bigger viewports.
 
 ## Landing page
 ![landing page wireframe](https://github.com/Ryagg/scifi_zone/blob/main/wireframes/home.jpg)
